@@ -1,0 +1,40 @@
+# Dependencies and generated files
+node_modules/
+.expo/
+.expo-shared/
+dist/
+web-build/
+expo-env.d.ts
+*.tsbuildinfo
+/ios/
+/android/
+.kotlin/
+.metro-health-check*
+
+# Local configuration and signing material
+.env
+.env.*
+.npmrc
+.yarnrc*
+*.pem
+*.key
+*.p12
+*.p8
+*.cer
+*.mobileprovision
+*.jks
+*.keystore
+credentials.json
+google-services.json
+GoogleService-Info.plist
+*.ipa
+*.apk
+*.aab
+*.app/
+
+# Tooling and logs
+.DS_Store
+.idea/
+.vscode/
+*.log
+coverage/
